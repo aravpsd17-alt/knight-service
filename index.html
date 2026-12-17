@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knights Service | Pirate Community</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #071522;
+      color: white;
+    }
+
+    header {
+      height: 75px;
+      padding: 0 8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(4, 15, 27, 0.95);
+      border-bottom: 1px solid #bd923e;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: 900;
+      color: #e6b94f;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #e6b94f;
+    }
+
+    .hero {
+      min-height: 600px;
+      padding: 100px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background:
+        linear-gradient(rgba(3, 15, 28, 0.48),
+        rgba(3, 15, 28, 0.9)),
+        url("https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2000&q=85")
+        center/cover;
+    }
+
+    .hero-tag {
+      color: #e6b94f;
+      letter-spacing: 5px;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 8vw, 85px);
+      font-weight: 900;
+      letter-spacing: 3px;
+      text-shadow: 0 5px 25px black;
+    }
+
+    .hero h1 span {
+      color: #e6b94f;
+    }
+
+    .hero p {
+      margin-top: 20px;
+      color: #d1dce5;
+      font-size: 17px;
+      max-width: 600px;
+      line-height: 1.7;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 35px;
+    }
+
+    .btn {
+      padding: 15px 28px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .primary {
+      background: #d8aa48;
+      color: #101820;
+    }
+
+    .secondary {
+      border: 1px solid #d8aa48;
+      color: white;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 25px #d8aa4840;
+    }
+
+    section {
+      padding: 80px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 35px;
+      margin-bottom: 15px;
+      color: #e6b94f;
+    }
+
+    .section-description {
+      text-align: center;
+      color: #aab9c7;
+      margin-bottom: 45px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: linear-gradient(145deg, #142b3c, #0b1c2b);
+      padding: 30px;
+      border: 1px solid #304657;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-7px);
+      border-color: #d8aa48;
+    }
+
+    .card .emoji {
+      font-size: 35px;
+      margin-bottom: 18px;
+    }
+
+    .card h3 {
+      color: #e6b94f;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #b5c4d1;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .discord {
+      text-align: center;
+      background: linear-gradient(120deg, #102d43, #091724);
+      border-top: 1px solid #bd923e;
+      border-bottom: 1px solid #bd923e;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #8799a8;
+      font-size: 13px;
+    }
+
+    @media(max-width: 700px) {
+      header {
+        padding: 15px 5%;
+        height: auto;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav {
+        gap: 13px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+
+      .hero {
+        min-height: 520px;
+      }
+
+      section {
+        padding: 60px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">⚔ KNIGHTS SERVICE</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#crew">Crew</a>
+    <a href="#services">Services</a>
+    <a href="#discord">Discord</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="hero-tag">WELCOME TO THE GRAND LINE</div>
+
+    <h1>KNIGHTS <span>SERVICE</span></h1>
+
+    <p>
+      A community built for pirates, adventurers and warriors.
+      Join our crew, explore the seas and make your mark.
+    </p>
+
+    <div class="buttons">
+      <a class="btn primary"
+         href="https://discord.gg/aqRRxAzpr"
+         target="_blank">JOIN OUR CREW ⚔</a>
+
+      <a class="btn secondary"
+         href="#services">EXPLORE SERVICES</a>
+    </div>
+  </section>
+
+  <section id="crew">
+    <h2 class="section-title">THE CREW</h2>
+    <p class="section-description">
+      Every great adventure starts with a crew.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="emoji">👑</div>
+        <h3>Our Community</h3>
+        <p>Meet other players, make friends and become part of Knights Service.</p>
+      </div>
+
+      <div class="card">
+        <div class="emoji">🌊</div>
+        <h3>Our Adventure</h3>
+        <p>Explore Blox Fruits, share experiences and take on new challenges.</p>
+      </div>
+
+      <div class="card">
+        <div class="emoji">⚔️</div>
+        <h3>Our Mission</h3>
+        <p>Build a strong, active and welcoming pirate community.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">OUR SERVICES</h2>
+    <p class="section-description">
+      Your next adventure starts here.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="emoji">🍈</div>
+        <h3>Fruit Trading</h3>
+        <p>Connect with other players and discuss fruit trades.</p>
+      </div>
+
+      <div class="card">
+        <div class="emoji">⚔️</div>
+        <h3>Raids & Grinding</h3>
+        <p>Find other players to team up with for adventures.</p>
+      </div>
+
+      <div class="card">
+        <div class="emoji">🎁</div>
+        <h3>Giveaways</h3>
+        <p>Stay updated with community events and giveaways.</p>
+      </div>
+
+      <div class="card">
+        <div class="emoji">📢</div>
+        <h3>Announcements</h3>
+        <p>Keep up with the latest Knights Service news.</p>
+        <a href="https://discord.com/channels/1577070806121455706/1577070808818253997"
+           target="_blank"
+           style="color:#e6b94f;display:inline-block;margin-top:15px;">
+          View announcements →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="discord" id="discord">
+    <h2 class="section-title">READY TO SET SAIL?</h2>
+
+    <p class="section-description">
+      Your crew is waiting. Join Knights Service today!
+    </p>
+
+    <div class="buttons">
+      <a class="btn primary"
+         href="https://discord.gg/aqRRxAzpr"
+         target="_blank">JOIN DISCORD 🏴‍☠️</a>
+
+      <a class="btn secondary"
+         href="https://discord.com/channels/1577070806121455706/1577070808818254002"
+         target="_blank">GENERAL CHAT</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>⚔ KNIGHTS SERVICE ⚔</p>
+  <p style="margin-top:10px;">
+    Set Sail. Find Your Crew. Conquer the Grand Line.
+  </p>
+  <p style="margin-top:10px;">© 2026 Knights Service Community</p>
+</footer>
+
+</body>
+</html>
